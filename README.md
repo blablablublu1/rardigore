@@ -1,0 +1,2 @@
+# rardigore
+servidor hardicore minecraft
